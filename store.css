@@ -1,0 +1,53 @@
+.head-bg{
+    background-color: rgb(27, 27, 27);
+    color: white;
+    padding: 20px;
+    margin:9px;
+}
+
+.center-bg{
+    text-align: center;
+    background-color: whitesmoke;
+}
+
+a{
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 10px;
+    color: black;
+    padding-bottom: 20%;
+    
+}
+
+.gree{
+    border-left: 5px solid green;
+    background-color: whitesmoke;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.blac{
+    border-left: 5px solid black;
+    background-color: whitesmoke;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.price{
+    color: green;
+
+}
+
+.offer{
+    color: red;
+}
+
+.sell{
+    font-weight: bold;
+}
+
+.out{
+    font-style: italic;
+    color: rgb(138, 134, 134);
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
